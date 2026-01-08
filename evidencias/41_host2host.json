@@ -1,0 +1,6 @@
+{
+  "type": "HostToHostIntent",
+  "appId": "org.onosproject.cli",
+  "one": "BE:D3:EB:03:62:F5/None",
+  "two": "EA:DB:6A:A0:F1:A4/None"
+}

@@ -1,0 +1,5 @@
+HTTP/1.1 201 Created
+Location: http://127.0.0.1:8181/onos/v1/intents/org.onosproject.cli/3145749
+Content-Length: 0
+Server: Jetty(9.4.28.v20200408)
+

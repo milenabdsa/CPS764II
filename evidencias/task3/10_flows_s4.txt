@@ -1,0 +1,5 @@
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x10000687421fe, duration=609.251s, table=0, n_packets=197, n_bytes=27383, send_flow_rem priority=40000,dl_type=0x8942 actions=CONTROLLER:65535,clear_actions
+ cookie=0x10000261e0911, duration=609.251s, table=0, n_packets=197, n_bytes=27383, send_flow_rem priority=40000,dl_type=0x88cc actions=CONTROLLER:65535,clear_actions
+ cookie=0x1000011326ce6, duration=609.251s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40000,arp actions=CONTROLLER:65535,clear_actions
+ cookie=0xad0000440160ef, duration=609.221s, table=0, n_packets=97, n_bytes=11136, send_flow_rem priority=100,in_port=2 actions=output:1

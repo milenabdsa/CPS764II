@@ -1,0 +1,7 @@
+{
+  "type": "PointToPointIntent",
+  "appId": "org.onosproject.cli",
+  "priority": 100,
+  "ingressPoint": { "device": "of:0000000000000004", "port": "1" },
+  "egressPoint":  { "device": "of:0000000000000001", "port": "1" }
+}

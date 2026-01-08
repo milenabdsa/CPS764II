@@ -1,0 +1,1 @@
+{"code":400,"message":"ingressPoint member is required in Intent"}
